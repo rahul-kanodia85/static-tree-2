@@ -1,0 +1,118 @@
+body {
+  font-family: 'Noto Kufi Arabic', Tahoma, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+text {
+    font: 12px 'Noto Kufi Arabic', Tahoma, sans-serif;
+    text-anchor: middle;
+    dominant-baseline: middle;
+    pointer-events: none;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 80px;
+  }
+
+  tspan {
+    font: 12px 'Noto Kufi Arabic', Tahoma, sans-serif;
+    text-anchor: middle;
+    dominant-baseline: middle;
+    pointer-events: none;
+  }
+  
+      /* Modal-related CSS from D3 Tree RTL common-styles.css */
+      .modal-content {
+        border-radius: 20px;
+      }
+  
+      .avatar {
+        position: relative;
+        width: 100px;
+        height: 100px;
+        margin: 0 auto;
+      }
+  
+      .avatar img {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        border: 2px solid #007bff;
+        object-fit: cover;
+        object-position: center;
+      }
+  
+      .badge-custom {
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #e0f0ff;
+        color: #007bff;
+        border-radius: 12px;
+        padding: 2px 12px;
+        font-size: 12px;
+        border: 2px solid #007bff;
+      }
+  
+      .user-name {
+        margin: 15px 0 5px;
+        font-weight: 600;
+        font-size: 20px;
+        text-align: center;
+        color: #1a202c;
+      }
+  
+      .info-pair {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 10px;
+        font-size: 14px;
+        color: #555;
+      }
+  
+      .info-item {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+  
+      .tag-boxes {
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+        margin-top: 15px;
+      }
+  
+      .tag {
+        flex: 1;
+        background: #e0f0ff;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 14px;
+        text-align: center;
+        color: #000;
+      }
+  
+      .modal-footer .btn {
+        width: 100%;
+        border-radius: 25px;
+      }
+  
+      .tree-container {
+        width: 100%;
+        height: calc(100vh - 7.5rem);
+        position: relative;
+        touch-action: none;
+        border-top: 0.09765625rem solid #ddd;
+        margin-top: 0;
+        clear: both;
+        z-index: 1;
+      }
+  
+      svg {
+        width: 100%;
+        height: 100%;
+      }
+  

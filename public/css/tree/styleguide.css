@@ -1,0 +1,57 @@
+:root {
+    --graygray-200: rgba(226, 232, 240, 1);
+    --spacing-20: 20px;
+    --variable-collection-input-text: rgba(108, 114, 120, 1);
+    --colors-black-10: rgba(0, 0, 0, 0.1);
+
+    /* Primary and Secondary Colors */
+    --primary-color: #051d88;
+    --secondary-color: #d1e1f8;
+    --primary-hover: rgba(5, 29, 136, 0.9);
+    --primary-active: rgba(5, 29, 136, 0.8);
+    --primary-light: rgba(5, 29, 136, 0.05);
+}
+
+/*
+
+To enable a theme in your HTML, simply add one of the following data attributes to an HTML element, like so:
+
+<body data-spacing-mode="standard">
+    <!-- the rest of your content -->
+</body>
+
+You can apply the theme on any DOM node, not just the `body`
+
+*/
+
+[data-spacing-mode="standard"] {
+    --spacing-20: 20px;
+}
+
+[data-spacing-mode="expanded-4"] {
+    --spacing-20: 24px;
+}
+
+[data-spacing-mode="expanded-8"] {
+    --spacing-20: 28px;
+}
+
+[data-spacing-mode="condensed-4"] {
+    --spacing-20: 16px;
+}
+
+[data-colors-mode="snowui-light"] {
+    --colors-black-10: rgba(0, 0, 0, 0.1);
+}
+
+[data-colors-mode="snowui-dark"] {
+    --colors-black-10: rgba(255, 255, 255, 0.15);
+}
+
+[data-colors-mode="ios-macos-light"] {
+    --colors-black-10: rgba(0, 0, 0, 0.1);
+}
+
+[data-colors-mode="ios-macos-dark"] {
+    --colors-black-10: rgba(255, 255, 255, 0.15);
+}

@@ -1,0 +1,30 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+@import url("https://fonts.googleapis.com/css?family=IBM+Plex+Sans+Arabic:400|Almarai:700");
+* {
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+}
+html,
+body {
+    margin: 0px;
+    height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+    outline: 2px solid #4a90e2 !important;
+    outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+    text-decoration: none;
+}
+@font-face {
+    font-family: "Expo Arabic-SemiBold";
+    src: url("https://anima-uploads.s3.amazonaws.com/5d9905ea10afe710f57c068e/ArbFONTS-ExpoArabic-SemiBold.ttf")
+    format("truetype");
+}
+
+@font-face {
+    font-family: "Expo Arabic-Book";
+    src: url("https://anima-uploads.s3.amazonaws.com/projects/60c11a988af0d8f406859331/fonts/janna-lt-bold.ttf")
+    format("truetype");
+}

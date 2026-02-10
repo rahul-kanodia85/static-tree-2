@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f7f8fb;
+    color: #1a1a1a;
+}
+
+.page {
+    height: 100vh;
+    background: #fff;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+}
+
+.header-left,
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon-btn {
+    border: none;
+    background: #f1f3f9;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding: 8px 32px 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    width: 180px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    margin: 0;
+    color: #1f3bb3;
+}
+
+.divider {
+    width: 80px;
+    height: 2px;
+    background: #1f3bb3;
+    margin: 6px auto 0;
+}
+
+.menu-btn {
+    background: #1f3bb3;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Tree Area */
+.tree-area {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+/* Person Card */
+.person-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 16px;
+    width: 360px;
+}
+
+.card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.details-link {
+    font-size: 13px;
+    color: #999;
+    text-decoration: none;
+}
+
+.info h3 {
+    margin: 8px 0 12px;
+}
+
+.children-count {
+    background: #e9f0ff;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    width: 120px;
+}
+
+.children-count span {
+    display: block;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.avatar img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Floating Menu */
+.floating-menu {
+    position: fixed;
+    right: 24px;
+    top: 120px;
+    background: #f2f5ff;
+    border-radius: 16px;
+    padding: 16px;
+    width: 220px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.floating-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.floating-menu li {
+    padding: 12px 0;
+    border-bottom: 1px solid #e0e4f5;
+    cursor: pointer;
+}
+
+.floating-menu li:last-child {
+    border-bottom: none;
+}
